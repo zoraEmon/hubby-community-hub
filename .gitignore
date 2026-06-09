@@ -1,0 +1,23 @@
+# Node
+node_modules/
+dist/
+build/
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Supabase Local
+supabase/.temp/
+supabase/.branches/
+
+# Cloudflare Wrangler
+.wrangler/
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+.idea/
+.DS_Store
