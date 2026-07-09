@@ -1,0 +1,62 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Hubby: Start Full Stack",
+      "dependsOn": [
+        "Start Frontend (Vite)",
+        "Start CMS (EmDash)",
+        "Start Backend (Supabase)"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "runOptions": {
+        "runOn": "folderOpen"
+      }
+    },
+    {
+      "label": "Start Frontend (Vite)",
+      "type": "shell",
+      "command": "npm run dev",
+      "options": {
+        "cwd": "${workspaceFolder}/apps/web"
+      },
+      "isBackground": true,
+      "presentation": {
+        "group": "hubby-dev",
+        "panel": "split",
+        "clear": true
+      }
+    },
+    {
+      "label": "Start CMS (EmDash)",
+      "type": "shell",
+      "command": "npm run dev",
+      "options": {
+        "cwd": "${workspaceFolder}/apps/cms"
+      },
+      "isBackground": true,
+      "presentation": {
+        "group": "hubby-dev",
+        "panel": "split",
+        "clear": true
+      }
+    },
+    {
+      "label": "Start Backend (Supabase)",
+      "type": "shell",
+      "command": "supabase start",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "isBackground": true,
+      "presentation": {
+        "group": "hubby-dev",
+        "panel": "split",
+        "clear": true
+      }
+    }
+  ]
+}
