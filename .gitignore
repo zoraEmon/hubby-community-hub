@@ -8,9 +8,9 @@ build/
 .env.local
 .env.*.local
 
-# Supabase Local
-supabase/.temp/
-supabase/.branches/
+# server Local
+server/.temp/
+server/.branches/
 
 # Cloudflare Wrangler
 .wrangler/

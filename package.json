@@ -4,7 +4,12 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev:web": "npm run dev --workspace=apps/web",
+    "dev:cms": "npm run dev --workspace=apps/cms",
+    "db:start": "cd server && supabase start",
+    "db:stop": "cd server && supabase stop",
+    "dev": "npm run dev:web & npm run dev:cms & npm run db:start"
   },
   "keywords": [],
   "author": "",
